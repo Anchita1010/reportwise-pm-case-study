@@ -1,0 +1,4 @@
+# Keep raw survey responses private; publish only aggregated results
+01-research/survey/responses.csv
+*.csv.bak
+.DS_Store
